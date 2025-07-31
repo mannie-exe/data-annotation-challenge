@@ -1,0 +1,7 @@
+[project]
+name = "data-annotation-challenge"
+version = "0.0.0"
+description = "dataannotation.tech's Python programming challenge from July 31, 2025"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["bs4>=0.0.2", "requests>=2.32.4"]
